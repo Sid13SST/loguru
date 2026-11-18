@@ -1,3 +1,9 @@
+`Unreleased`_
+=============
+
+- Fix chained exceptions (``__cause__`` or ``__context__``) missing from the formatted traceback when the logged exception evaluates as false, for example if it defines ``__bool__()`` or ``__len__()``.
+
+
 `0.8.0`_ (2026-11-11)
 =====================
 
